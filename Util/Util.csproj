@@ -4,8 +4,14 @@
         <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
         <PackageId>NlpToolkit-Util</PackageId>
         <IsPackable>true</IsPackable>
-        <PackageVersion>1.0.8</PackageVersion>
-        <TargetFramework>net8.0</TargetFramework>
+        <PackageVersion>1.0.9</PackageVersion>
+        <TargetFramework>net11.0</TargetFramework>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
     </PropertyGroup>
+
+    <ItemGroup>
+      <None Include="..\README.md" Pack="true" PackagePath="\" />
+    </ItemGroup>
 	
 </Project>
